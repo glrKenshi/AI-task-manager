@@ -26,19 +26,7 @@
 | `PATCH`| `/:id`     | Частичное обновление |
 | `DELETE` | `/:id`   | Удаление |
 
-Пример тела ошибки:
-
-```json
-{
-  "error": {
-    "code": "VALIDATION_ERROR",
-    "message": "…",
-    "status": 422
-  }
-}
-```
-
-Структура репозитория:
+"Состав" проекта:
 
 ```
 client/     React, Vite, Tailwind, axios, хуки, компоненты
